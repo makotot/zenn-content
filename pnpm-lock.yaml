@@ -18,8 +18,8 @@ importers:
         specifier: 10.1.0
         version: 10.1.0
       zenn-cli:
-        specifier: 0.5.16
-        version: 0.5.16(@types/markdown-it@14.2.0)(supports-color@10.2.2)
+        specifier: 0.5.17
+        version: 0.5.17(@types/markdown-it@14.2.0)(supports-color@10.2.2)
 
 packages:
 
@@ -1894,13 +1894,13 @@ packages:
     resolution: {integrity: sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==}
     engines: {node: '>=0.4'}
 
-  zenn-cli@0.5.16:
-    resolution: {integrity: sha512-2BtTi46yLr5s6aczxk2Ul7Guc6tlc9u8Wtxe54V1oOAUWcSRMS7CamhUopUpIBn+xzR6s7J+6Mhil0OwEbQoFA==}
+  zenn-cli@0.5.17:
+    resolution: {integrity: sha512-5VU3mAqXkZfuSnRc6Ze90mJHJLOrLtWS8uxFV3RF3NWPcjB5QfAQqtG9z7gfhp0KDXXM7VdbgyhEqPzn+v9oCQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  zenn-markdown-html@0.5.16:
-    resolution: {integrity: sha512-CmCZZ9na8rjAOlFXWse88CQ+64EQQjs35CBhv/yc+GAUFIYxcyrwzf62SR5AdBQFJ/SjwY6aevpv+PvQsNoExw==}
+  zenn-markdown-html@0.5.17:
+    resolution: {integrity: sha512-HSQ09hNAunY5lq3+HqLt8oYy04fieb5bj1Ia20sP/uRSgXzSsMKFmrAKBR8LawB9TLLzdokI482kVI3hBTw0+w==}
     engines: {node: '>=22.12.0'}
 
   zlibjs@0.3.1:
@@ -4134,7 +4134,7 @@ snapshots:
 
   xtend@4.0.2: {}
 
-  zenn-cli@0.5.16(@types/markdown-it@14.2.0)(supports-color@10.2.2):
+  zenn-cli@0.5.17(@types/markdown-it@14.2.0)(supports-color@10.2.2):
     dependencies:
       '@ai-sdk/amazon-bedrock': 5.0.126(zod@4.6.7)
       '@ai-sdk/anthropic': 4.0.90(zod@4.6.7)
@@ -4164,7 +4164,7 @@ snapshots:
       open: 11.0.4
       package-manager-detector: 1.6.0
       ws: 8.22.0
-      zenn-markdown-html: 0.5.16(@types/markdown-it@14.2.0)
+      zenn-markdown-html: 0.5.17(@types/markdown-it@14.2.0)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@types/markdown-it'
@@ -4172,7 +4172,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  zenn-markdown-html@0.5.16(@types/markdown-it@14.2.0):
+  zenn-markdown-html@0.5.17(@types/markdown-it@14.2.0):
     dependencies:
       cheerio: 1.2.0
       markdown-it: 15.0.3
