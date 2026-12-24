@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "oxfmt": "0.84.0",
-    "textlint": "16.1.4",
+    "textlint": "16.2.0",
     "textlint-rule-preset-japanese": "10.1.0",
     "zenn-cli": "0.5.20"
   }
